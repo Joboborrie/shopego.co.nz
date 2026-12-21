@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>EGO-PRO | EGO Highway X2 — NZ Road-Legal Electric Moped</title>
+  <title>SHOP EGO.CO.NZ | EGO Highway X2 — Batch 01 Clearance</title>
   <style>
     :root {
       --bg-dark: #0e1013;
@@ -15,6 +15,7 @@
       --text-muted: #7c8493;
       --accent-red: #e52521;
       --accent-red-hover: #c91d19;
+      --accent-amber: #f59e0b;
     }
 
     * {
@@ -65,7 +66,7 @@
     }
 
     .brand-logo {
-      font-size: 1.35rem;
+      font-size: 1.2rem;
       font-weight: 900;
       letter-spacing: 0.08em;
       text-transform: uppercase;
@@ -101,6 +102,7 @@
       font-size: 0.75rem;
       font-weight: 700;
       letter-spacing: 0.06em;
+      white-space: nowrap;
     }
 
     .hero {
@@ -115,9 +117,9 @@
 
     .hero-grid {
       display: grid;
-      grid-template-columns: 0.9fr 1.1fr;
+      grid-template-columns: 0.92fr 1.08fr;
       align-items: center;
-      gap: 24px;
+      gap: 28px;
       width: 100%;
       padding: 40px 0;
     }
@@ -125,6 +127,22 @@
     .hero-content {
       position: relative;
       z-index: 2;
+    }
+
+    .batch-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: rgba(229, 37, 33, 0.14);
+      border: 1px solid rgba(229, 37, 33, 0.45);
+      color: #ff8a87;
+      font-size: 0.75rem;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      margin-bottom: 14px;
     }
 
     .hero-title {
@@ -149,35 +167,50 @@
       text-transform: uppercase;
     }
 
-    .hero-subtitle {
-      margin-top: 28px;
-      font-size: 1.25rem;
-      font-weight: 800;
-      line-height: 1.25;
-      letter-spacing: 0.02em;
-      text-transform: uppercase;
+    .hero-price-bar {
+      margin-top: 22px;
+      padding: 14px 18px;
+      border-radius: 10px;
+      background: rgba(29, 33, 40, 0.9);
+      border: 1px solid var(--border-subtle);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      gap: 14px;
+    }
+
+    .hero-price {
+      font-size: 1.65rem;
+      font-weight: 900;
+      color: #ffffff;
+    }
+
+    .hero-deposit {
+      font-size: 0.88rem;
+      color: var(--accent-amber);
+      font-weight: 700;
     }
 
     .hero-description {
-      margin-top: 12px;
+      margin-top: 14px;
       font-size: 0.98rem;
       color: var(--text-secondary);
       line-height: 1.6;
-      max-width: 440px;
+      max-width: 480px;
     }
 
     .hero-actions {
       display: flex;
       flex-wrap: wrap;
       gap: 12px;
-      margin-top: 28px;
+      margin-top: 24px;
     }
 
     .btn {
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      padding: 13px 24px;
+      padding: 13px 22px;
       border-radius: 6px;
       font-size: 0.8rem;
       font-weight: 800;
@@ -210,7 +243,7 @@
     }
 
     .hero-footnote {
-      margin-top: 20px;
+      margin-top: 16px;
       font-size: 0.78rem;
       color: var(--text-muted);
       line-height: 1.5;
@@ -219,8 +252,9 @@
     .hero-media {
       position: relative;
       display: flex;
-      justify-content: flex-end;
-      align-items: center;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 10px;
     }
 
     .hero-media img {
@@ -234,35 +268,41 @@
       border: 1px solid rgba(255, 255, 255, 0.08);
     }
 
+    .media-note {
+      font-size: 0.76rem;
+      color: var(--text-muted);
+      text-align: right;
+    }
+
     .pillars {
       background: var(--bg-surface);
       border-top: 1px solid var(--border-subtle);
       border-bottom: 1px solid var(--border-subtle);
-      padding: 48px 0;
+      padding: 44px 0;
     }
 
     .pillars-grid {
       display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 32px;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 28px;
     }
 
     .pillar-item h3 {
-      font-size: 0.95rem;
+      font-size: 0.92rem;
       font-weight: 800;
       letter-spacing: 0.06em;
       text-transform: uppercase;
-      margin-bottom: 8px;
+      margin-bottom: 6px;
       color: #ffffff;
     }
 
     .pillar-item p {
-      font-size: 0.92rem;
+      font-size: 0.9rem;
       color: var(--text-secondary);
     }
 
     .section {
-      padding: 88px 0;
+      padding: 84px 0;
     }
 
     .section-alt {
@@ -334,14 +374,14 @@
       background: var(--bg-card);
       border: 1px solid var(--border-subtle);
       border-radius: 12px;
-      padding: 36px;
+      padding: 32px;
     }
 
     .gallery-grid {
       display: grid;
       grid-template-columns: repeat(2, 1fr);
       gap: 24px;
-      margin-top: 36px;
+      margin-top: 32px;
     }
 
     .gallery-card {
@@ -349,15 +389,30 @@
       border: 1px solid var(--border-subtle);
       border-radius: 12px;
       overflow: hidden;
+      display: flex;
+      flex-direction: column;
     }
 
-    .gallery-card img {
+    .gallery-frame {
+      aspect-ratio: 16 / 10;
       width: 100%;
-      height: 300px;
-      object-fit: contain;
       background: var(--bg-dark);
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .gallery-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
       display: block;
-      padding: 12px;
+    }
+
+    .gallery-frame.is-portrait img {
+      object-fit: cover;
+      object-position: center 35%;
     }
 
     .gallery-caption {
@@ -379,7 +434,7 @@
     .stat-row {
       display: grid;
       grid-template-columns: repeat(2, 1fr);
-      gap: 24px;
+      gap: 20px;
     }
 
     .stat-box {
@@ -390,13 +445,13 @@
     }
 
     .stat-box .num {
-      font-size: 1.65rem;
+      font-size: 1.55rem;
       font-weight: 900;
       color: #ffffff;
     }
 
     .stat-box .label {
-      font-size: 0.8rem;
+      font-size: 0.78rem;
       text-transform: uppercase;
       letter-spacing: 0.06em;
       color: var(--text-muted);
@@ -405,24 +460,24 @@
 
     .pricing-header {
       text-align: center;
-      max-width: 680px;
-      margin: 0 auto 48px;
+      max-width: 720px;
+      margin: 0 auto 44px;
     }
 
     .price-tag {
-      font-size: 2.75rem;
+      font-size: 2.5rem;
       font-weight: 900;
       color: #ffffff;
-      margin: 12px 0 6px;
+      margin: 10px 0 6px;
     }
 
     .price-note {
-      font-size: 0.88rem;
-      color: var(--text-muted);
+      font-size: 0.9rem;
+      color: var(--text-secondary);
     }
 
     .spec-table-wrap {
-      max-width: 880px;
+      max-width: 920px;
       margin: 0 auto;
       background: var(--bg-card);
       border: 1px solid var(--border-subtle);
@@ -436,7 +491,7 @@
     }
 
     th, td {
-      padding: 18px 24px;
+      padding: 16px 24px;
       text-align: left;
       border-bottom: 1px solid var(--border-subtle);
       font-size: 0.95rem;
@@ -448,7 +503,7 @@
     }
 
     th {
-      width: 36%;
+      width: 34%;
       font-weight: 700;
       color: var(--text-secondary);
       background: rgba(255, 255, 255, 0.02);
@@ -463,21 +518,21 @@
       background: linear-gradient(135deg, #1d2128 0%, #14171c 100%);
       border: 1px solid var(--border-subtle);
       border-radius: 16px;
-      padding: 56px 40px;
+      padding: 52px 36px;
       text-align: center;
-      max-width: 960px;
+      max-width: 980px;
       margin: 0 auto;
     }
 
     .cta-box h2 {
       font-size: clamp(1.75rem, 3vw, 2.35rem);
       font-weight: 800;
-      margin-bottom: 14px;
+      margin-bottom: 12px;
     }
 
     .cta-box p {
-      max-width: 600px;
-      margin: 0 auto 28px;
+      max-width: 640px;
+      margin: 0 auto 24px;
       color: var(--text-secondary);
     }
 
@@ -485,7 +540,46 @@
       display: flex;
       justify-content: center;
       flex-wrap: wrap;
-      gap: 14px;
+      gap: 12px;
+    }
+
+    .reassurance-line {
+      margin-top: 18px;
+      font-size: 0.84rem;
+      color: var(--text-secondary);
+    }
+
+    .hold-form {
+      margin-top: 26px;
+      max-width: 680px;
+      margin-left: auto;
+      margin-right: auto;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+      text-align: left;
+    }
+
+    .hold-form input,
+    .hold-form select {
+      width: 100%;
+      padding: 12px 14px;
+      border-radius: 8px;
+      border: 1px solid var(--border-subtle);
+      background: var(--bg-dark);
+      color: var(--text-primary);
+      font-size: 0.9rem;
+    }
+
+    .hold-form button {
+      grid-column: 1 / -1;
+    }
+
+    .form-status {
+      grid-column: 1 / -1;
+      font-size: 0.86rem;
+      color: #86efac;
+      display: none;
     }
 
     footer {
@@ -534,10 +628,15 @@
     }
 
     @media (max-width: 960px) {
+      .container {
+        padding: 0 20px;
+      }
+
       .hero-grid,
       .split-grid,
       .pillars-grid,
-      .gallery-grid {
+      .gallery-grid,
+      .hold-form {
         grid-template-columns: 1fr;
       }
 
@@ -550,34 +649,45 @@
 <body>
   <header>
     <div class="container nav-inner">
-      <a href="#" class="brand-logo">EGO-PRO</a>
+      <a href="#" class="brand-logo">SHOP EGO.CO.NZ</a>
       <ul class="nav-links">
         <li><a href="#features">Features</a></li>
         <li><a href="#gallery">Gallery</a></li>
         <li><a href="#specs">Specs</a></li>
-        <li><a href="#reserve">Reserve</a></li>
+        <li><a href="#reserve">Hold a VIN</a></li>
       </ul>
-      <div class="region-badge">NZ ROAD-LEGAL</div>
+      <div class="region-badge">Batch 01 &bull; Rosedale, AKL</div>
     </div>
   </header>
 
   <section class="hero">
     <div class="container hero-grid">
       <div class="hero-content">
+        <div class="batch-pill">Clearance Allocation &bull; <span id="units-left">25</span> of 25 Units Left</div>
         <h1 class="hero-title">EGO Highway <span>X2</span></h1>
-        <div class="hero-status">Available Now in New Zealand</div>
-        <h2 class="hero-subtitle">Silent Electric Power. Full-Size Stance.</h2>
-        <p class="hero-description">
-          Ride on a standard NZ car licence with no WOF required, 22L lockable Centre-Core storage, and a smart cockpit built for daily commuting.
-        </p>
-        <div class="hero-actions">
-          <a href="#reserve" class="btn btn-primary">Reserve Now</a>
-          <a href="#specs" class="btn btn-secondary">View Specs</a>
+        <div class="hero-status">SHOP EGO.CO.NZ &bull; NZ Road-Legal Electric Moped</div>
+
+        <div class="hero-price-bar">
+          <div class="hero-price">$[PRICE] NZD <span style="font-size:0.85rem;color:#b0b7c3;font-weight:600;">incl. GST</span></div>
+          <div class="hero-deposit">$[DEPOSIT] NZD refundable VIN hold</div>
         </div>
-        <p class="hero-footnote">Direct NZ distribution via shopego.co.nz / EGOBIKES.CO.NZ.</p>
+
+        <p class="hero-description">
+          Ride on a standard NZ car licence with no WOF required, 22L lockable Centre-Core storage, and Batch 01 belt-drive commuter hardware ready for Rosedale pickup or NZ dispatch.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#reserve" class="btn btn-primary">Lock VIN Hold</a>
+          <a href="sms:+64XXXXXXXXX?body=Hi%20SHOP%20EGO.CO.NZ%2C%20I%20want%20to%20hold%20a%20Highway%20X2%20VIN" class="btn btn-secondary">SMS / Text Now</a>
+          <a href="tel:+64XXXXXXXXX" class="btn btn-secondary">Call Rosedale</a>
+        </div>
+
+        <p class="hero-footnote">Direct clearance storefront at shopego.co.nz.</p>
       </div>
+
       <div class="hero-media">
-        <img src="./hero-bike.png" alt="EGO Highway X2 electric moped" />
+        <img src="./hero-bike.png" alt="EGO Highway X2 electric moped studio shot" />
+        <div class="media-note">Studio reference shot shown; plate/trim details confirmed on your Batch 01 VIN sheet.</div>
       </div>
     </div>
   </section>
@@ -586,15 +696,19 @@
     <div class="container pillars-grid">
       <div class="pillar-item">
         <h3>Car Licence Ready</h3>
-        <p>Road-legal moped setup in NZ without needing a motorcycle licence or annual WOF.</p>
+        <p>NZ moped classification with no motorcycle licence or annual WOF required.</p>
       </div>
       <div class="pillar-item">
         <h3>Centre-Core 22L</h3>
-        <p>Lockable, weather-sealed onboard storage integrated cleanly into the frame.</p>
+        <p>Lockable, weather-sealed onboard bay built cleanly into the chassis.</p>
       </div>
       <div class="pillar-item">
-        <h3>Everyday Torque</h3>
-        <p>Smooth, quiet electric acceleration built for city lanes and coastal runs.</p>
+        <h3>Batch 01 Drivetrain</h3>
+        <p>Belt-drive electric setup engineered for quiet, low-maintenance daily rides.</p>
+      </div>
+      <div class="pillar-item">
+        <h3>Rosedale Support</h3>
+        <p>Local test-ride slots, handover checks, and servicing in Auckland.</p>
       </div>
     </div>
   </section>
@@ -602,15 +716,15 @@
   <section id="features" class="section">
     <div class="container split-grid">
       <div>
-        <span class="eyebrow">Integrated Design</span>
+        <span class="eyebrow">Batch 01 Build</span>
         <h2 class="section-title">Engineered for Real Commutes</h2>
         <p class="section-copy">
-          Designed around daily usability with balanced proportions, low-maintenance belt drive, and clear digital telemetry.
+          Built for daily NZ commuting with a belt-drive powertrain, practical frame storage, and clear instrumentation—sold exclusively through SHOP EGO.CO.NZ.
         </p>
         <ul class="feature-list">
           <li><strong>22L Centre-Core Storage:</strong> Vented, lockable compartment built into the chassis.</li>
-          <li><strong>Smart Cockpit:</strong> Clear instrumentation and side branding for night visibility.</li>
-          <li><strong>Chassis & Suspension:</strong> Rear shock setup tuned for stability and comfort.</li>
+          <li><strong>Belt-Drive Powertrain:</strong> Smooth, quiet electric transmission with minimal routine upkeep.</li>
+          <li><strong>Chassis &amp; Suspension:</strong> Rear shock geometry tuned for stability and commuter comfort.</li>
         </ul>
       </div>
       <div class="feature-card">
@@ -628,8 +742,8 @@
             <div class="label">NZ Moped Rules</div>
           </div>
           <div class="stat-box">
-            <div class="num">EV</div>
-            <div class="label">Zero Exhaust</div>
+            <div class="num">25 Units</div>
+            <div class="label">Clearance Run</div>
           </div>
         </div>
       </div>
@@ -640,33 +754,44 @@
     <div class="container">
       <span class="eyebrow">Studio Showcase</span>
       <h2 class="section-title">Built to Be Seen</h2>
+      <p class="section-copy">
+        Studio and colorway renders for reference; inspect your exact Batch 01 unit at Rosedale or request a walkaround video.
+      </p>
       <div class="gallery-grid">
         <div class="gallery-card">
-          <img src="./gallery-profile.jpg" alt="EGO Highway X2 signature profile" />
+          <div class="gallery-frame">
+            <img src="./gallery-profile.jpg" alt="EGO Highway X2 colorway profile reference" />
+          </div>
           <div class="gallery-caption">
-            <h3>Signature Profile</h3>
-            <p>Low-slung stance with clean studio proportions.</p>
+            <h3>Colorway Reference Profile</h3>
+            <p>Alternate studio colorway render—confirm exact Batch 01 paint/trim allocation before deposit.</p>
           </div>
         </div>
         <div class="gallery-card">
-          <img src="./gallery-cockpit-logo.jpg" alt="EGO Highway X2 cockpit and illuminated logo" />
+          <div class="gallery-frame is-portrait">
+            <img src="./gallery-cockpit-logo.jpg" alt="EGO Highway X2 cockpit and illuminated logo" />
+          </div>
           <div class="gallery-caption">
             <h3>Cockpit &amp; Illuminated EGO</h3>
             <p>Instrumentation and glowing side details.</p>
           </div>
         </div>
         <div class="gallery-card">
-          <img src="./gallery-rear-chassis.jpg" alt="EGO Highway X2 rear chassis and suspension" />
+          <div class="gallery-frame is-portrait">
+            <img src="./gallery-rear-chassis.jpg" alt="EGO Highway X2 rear chassis and suspension" />
+          </div>
           <div class="gallery-caption">
             <h3>Rear Chassis &amp; Suspension</h3>
             <p>Rear shock geometry and backrest seating.</p>
           </div>
         </div>
         <div class="gallery-card">
-          <img src="./gallery-infill-detail.jpg" alt="EGO Highway X2 rear three-quarter view" />
+          <div class="gallery-frame">
+            <img src="./gallery-infill-detail.jpg" alt="EGO Highway X2 rear three-quarter view" />
+          </div>
           <div class="gallery-caption">
             <h3>Wide Rear Three-Quarter</h3>
-            <p>Rear wheel profile, tail light, and plate mount.</p>
+            <p>Rear wheel profile, tail light, and studio plate mount (NZ plate issued on registration).</p>
           </div>
         </div>
       </div>
@@ -676,16 +801,19 @@
   <section id="specs" class="section">
     <div class="container">
       <div class="pricing-header">
-        <span class="eyebrow">Specifications</span>
-        <div class="price-tag">EGO Highway X2</div>
-        <p class="price-note">Confirm final NZD pricing, deposit terms, and NZTA compliance details before checkout.</p>
+        <span class="eyebrow">Batch 01 Specifications</span>
+        <div class="price-tag">$[PRICE] NZD</div>
+        <p class="price-note">Clearance pricing for Batch 01 &bull; $[DEPOSIT] NZD refundable hold &bull; Storefront: SHOP EGO.CO.NZ</p>
       </div>
       <div class="spec-table-wrap">
         <table>
-          <tr><th>Category</th><td>NZ Road-Legal Electric Moped</td></tr>
+          <tr><th>Class &amp; Top Speed</th><td>NZ Road-Legal Moped (up to 50 km/h, Class 1 car licence)</td></tr>
+          <tr><th>Battery &amp; Range</th><td>[BATTERY_SPEC] &bull; [RANGE_KM] km estimated range</td></tr>
+          <tr><th>Charging Time</th><td>[CHARGE_HOURS] hrs (standard NZ wall socket)</td></tr>
+          <tr><th>Drivetrain</th><td>Belt-drive electric setup (Batch 01)</td></tr>
           <tr><th>Storage</th><td>Centre-Core 22L lockable onboard bay</td></tr>
-          <tr><th>Drivetrain</th><td>Quiet electric hub / belt-drive layout</td></tr>
-          <tr><th>Brand / Storefront</th><td>EGO-PRO / EGOBIKES.CO.NZ</td></tr>
+          <tr><th>Warranty &amp; Servicing</th><td>[WARRANTY_TERMS] &bull; Rosedale, Auckland support</td></tr>
+          <tr><th>Storefront</th><td>SHOP EGO.CO.NZ (shopego.co.nz)</td></tr>
         </table>
       </div>
     </div>
@@ -694,12 +822,31 @@
   <section id="reserve" class="section section-alt">
     <div class="container">
       <div class="cta-box">
-        <h2>Reserve Your Highway X2</h2>
-        <p>Book a test ride or lock in allocation updates for New Zealand delivery.</p>
-        <div class="cta-buttons">
-          <a href="mailto:sales@shopego.co.nz?subject=EGO%20Highway%20X2%20Reservation" class="btn btn-primary">Email to Reserve</a>
-          <a href="#gallery" class="btn btn-secondary">Back to Gallery</a>
+        <span class="eyebrow">30-Second Allocation Hold</span>
+        <h2>Hold a Batch 01 VIN or Book Rosedale</h2>
+        <p>Lock a unit from the 25-bike clearance run or pick a test-ride window in Rosedale, Auckland.</p>
+
+        <form class="hold-form" onsubmit="handleHoldSubmit(event)">
+          <input type="text" required placeholder="Your name" aria-label="Your name" />
+          <input type="tel" required placeholder="NZ mobile (SMS / call)" aria-label="NZ mobile" />
+          <select aria-label="Slot preference">
+            <option value="vin-hold">VIN Hold ($[DEPOSIT] NZD)</option>
+            <option value="ro-thu">Rosedale Test Ride — Thu AM</option>
+            <option value="ro-sat">Rosedale Test Ride — Sat AM</option>
+          </select>
+          <button type="submit" class="btn btn-primary">Request Instant VIN Hold</button>
+          <div id="hold-status" class="form-status">Hold request noted. Text or call below to confirm your VIN immediately.</div>
+        </form>
+
+        <div class="cta-buttons" style="margin-top: 18px;">
+          <a href="sms:+64XXXXXXXXX?body=VIN%20Hold%20request%20—%20EGO%20Highway%20X2" class="btn btn-secondary">Text / SMS</a>
+          <a href="https://wa.me/64XXXXXXXXX?text=Hi%20SHOP%20EGO.CO.NZ%2C%20I%20want%20to%20check%20Batch%2001%20VIN%20availability" class="btn btn-secondary">WhatsApp</a>
+          <a href="mailto:sales@shopego.co.nz?subject=SHOP%20EGO.CO.NZ%20Batch%2001%20VIN%20Hold" class="btn btn-secondary">Email Sales</a>
         </div>
+
+        <p class="reassurance-line">
+          Deposits are refundable prior to VIN assignment/dispatch &bull; Rosedale pickup or tracked Auckland/NZ freight &bull; Covered under NZ Consumer Guarantees Act rights.
+        </p>
       </div>
     </div>
   </section>
@@ -708,18 +855,26 @@
     <div class="container">
       <div class="footer-top">
         <div class="footer-brand">
-          <div class="brand-logo">EGO-PRO</div>
-          <p>shopego.co.nz &bull; NZ Electric Moped Showcase</p>
+          <div class="brand-logo">SHOP EGO.CO.NZ</div>
+          <p>shopego.co.nz &bull; Rosedale, Auckland &bull; NZ Electric Moped Clearance</p>
         </div>
         <ul class="footer-links">
           <li><a href="#features">Features</a></li>
           <li><a href="#gallery">Gallery</a></li>
           <li><a href="#specs">Specs</a></li>
-          <li><a href="#reserve">Reserve</a></li>
+          <li><a href="#reserve">Hold a VIN</a></li>
         </ul>
       </div>
-      <div class="footer-bottom">&copy; 2026 EGO-PRO / shopego.co.nz. All rights reserved.</div>
+      <div class="footer-bottom">&copy; 2026 SHOP EGO.CO.NZ. All rights reserved.</div>
     </div>
   </footer>
+
+  <script>
+    function handleHoldSubmit(event) {
+      event.preventDefault();
+      const status = document.getElementById('hold-status');
+      status.style.display = 'block';
+    }
+  </script>
 </body>
 </html>
